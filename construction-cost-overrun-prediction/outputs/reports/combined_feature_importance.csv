@@ -1,0 +1,21 @@
+Experiment,Feature,Importance Mean,Importance Std
+Pre-construction,categorical__Project_Type_Remodeling,0.025111647569950445,0.00038633892109763795
+Pre-construction,categorical__Contract_Type_DBB,0.008695272160144877,0.00018068026179730802
+Pre-construction,categorical__Project_Type_Infrastructure,0.005911908190471988,0.00018496108959545368
+Pre-construction,log_numeric__Area,0.000828691647319782,7.108510089107094e-05
+Pre-construction,categorical__Contract_Type_Design-Build,0.0007154395895852386,5.6056916195740355e-05
+Pre-construction,categorical__Contract_Type_Turnkey,0.0006164939076379161,6.398030509179468e-05
+Pre-construction,non_log_numeric__Floor_Count,0.0003513808586039918,6.215310798932947e-05
+Pre-construction,log_numeric__Planned_Cost,3.3663628886679284e-05,6.481843087398298e-06
+Pre-construction,categorical__Structure_Type_Masonry,2.872616342380896e-06,1.7848619086894943e-06
+Pre-construction,categorical__Structure_Type_Concrete,1.4754445176998198e-06,8.938828047565264e-07
+Mid-construction Proxy,non_log_numeric__Change_Cost_Ratio,0.02287990484894746,0.0002274624340232043
+Mid-construction Proxy,log_numeric__Accident_Count,0.022871069992167533,0.0002718656326473039
+Mid-construction Proxy,categorical__Project_Type_Remodeling,0.017315121371771998,0.00011667874704396541
+Mid-construction Proxy,categorical__Contract_Type_DBB,0.008635700545569122,0.00011464623857307061
+Mid-construction Proxy,categorical__Project_Type_Infrastructure,0.003282559831883578,8.143240346198675e-05
+Mid-construction Proxy,non_log_numeric__Resource_Utilization,0.0019351120898415848,5.789495337828947e-05
+Mid-construction Proxy,non_log_numeric__Defect_Count,0.0016964065189212646,6.250292715103774e-05
+Mid-construction Proxy,non_log_numeric__Change_Order_Count,0.0008316494424567403,3.2288945583612184e-05
+Mid-construction Proxy,categorical__Contract_Type_Turnkey,0.0002817030483653546,3.0834584562595964e-05
+Mid-construction Proxy,categorical__Contract_Type_Design-Build,0.00027808517045903455,2.39693983446187e-05

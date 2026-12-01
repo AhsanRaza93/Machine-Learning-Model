@@ -1,0 +1,7 @@
+Model,Best Parameters
+Pre-construction Random Forest,"{'max_depth': 10, 'max_features': 0.7, 'min_samples_leaf': 1, 'min_samples_split': 5, 'n_estimators': 149}"
+Proxy Random Forest,"{'max_depth': 15, 'max_features': 0.7, 'min_samples_leaf': 4, 'min_samples_split': 10, 'n_estimators': 289}"
+Pre-construction Gradient Boosting,"{'learning_rate': np.float64(0.08116262258099886), 'max_depth': 2, 'min_samples_leaf': 3, 'min_samples_split': 9, 'n_estimators': 288, 'subsample': np.float64(0.879055047383946)}"
+Proxy Gradient Boosting,"{'learning_rate': np.float64(0.08384868504100158), 'max_depth': 3, 'min_samples_leaf': 5, 'min_samples_split': 9, 'n_estimators': 316, 'subsample': np.float64(0.7842803529062142)}"
+Pre-construction XGBoost,"{'colsample_bytree': np.float64(0.8953231076505833), 'learning_rate': np.float64(0.18384233835331837), 'max_depth': 2, 'min_child_weight': 4, 'n_estimators': 132, 'reg_lambda': np.float64(0.41779175143011815), 'subsample': np.float64(0.7932946965146986)}"
+Proxy XGBoost,"{'colsample_bytree': np.float64(0.8295835055926347), 'learning_rate': np.float64(0.06533353663762796), 'max_depth': 4, 'min_child_weight': 7, 'n_estimators': 269, 'reg_lambda': np.float64(0.3333283160680771), 'subsample': np.float64(0.9921266556524377)}"

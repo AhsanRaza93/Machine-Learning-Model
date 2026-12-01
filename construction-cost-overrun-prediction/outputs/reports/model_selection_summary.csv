@@ -1,0 +1,3 @@
+Experiment,Selected Model,Test MAE,Test RMSE,Test R2,CV MAE,CV Std MAE,Generalization Gap
+Pre-construction,Linear Regression,0.067154,0.083686,0.309852,0.066562,0.00034,1.4e-05
+Mid-construction Proxy,Gradient Boosting Tuned,0.038122,0.047846,0.774406,0.038257,0.000209,0.000664

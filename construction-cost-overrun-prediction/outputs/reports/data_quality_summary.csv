@@ -1,0 +1,13 @@
+Validation,Result
+Total Records,100000
+Total Columns,34
+Missing Values,0
+Duplicate Rows,0
+Duplicate Project IDs,0
+Negative Planned Costs,0
+Negative Actual Costs,0
+Invalid Resource Utilization,0
+Cost Overrun Mismatch,0
+Schedule Delay Mismatch,99980
+Projects with 55% Cost Overrun,699
+Projects with at least 50% Cost Overrun,1656

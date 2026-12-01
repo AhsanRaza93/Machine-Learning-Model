@@ -1,0 +1,3 @@
+Experiment,Mean Residual,Mean Absolute Error,Underestimation (%),Overestimation (%)
+Pre-construction,0.00034687952841105837,0.06715397251303029,44.775,55.225
+Mid-construction Proxy,0.00026118226493361,0.03812197179327152,42.870000000000005,57.13
