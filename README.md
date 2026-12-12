@@ -1,0 +1,1 @@
+A collection of Machine Learning projects, experiments, and applications exploring supervised and unsupervised learning, regression, classification, clustering, feature engineering, model optimization, and predictive analytics. Built to develop practical ML skills and implement data-driven solutions to real-world problems.
